@@ -1,0 +1,296 @@
+/* Solid Maroon and Gold Color Scheme - No Gradients */
+
+:root {
+    /* Solid Maroon Colors */
+    --maroon-dark: #4a0e0e;
+    --maroon-primary: #6b1a1a;
+    --maroon-medium: #8b2828;
+    --maroon-light: #a53939;
+
+    /* Solid Gold Colors */
+    --gold-dark: #b8860b;
+    --gold-primary: #d4af37;
+    --gold-light: #f0d78c;
+    --gold-bright: #ffd700;
+
+    /* Neutral Colors */
+    --white: #ffffff;
+    --black: #000000;
+    --gray-light: #e8eaed;
+    --gray-medium: #c0c5ce;
+    --gray-dark: #8b92a0;
+}
+
+/* Section Color Assignments - Alternating Maroon and Gold */
+
+/* Hero Section - Maroon Background */
+.hero-section {
+    background-color: var(--maroon-primary) !important;
+    background-image: none !important;
+}
+
+.hero-section .hero-title,
+.hero-section .hero-subtitle,
+.hero-section .stat-label {
+    color: var(--white) !important;
+}
+
+.hero-section .stat-number {
+    color: var(--gold-bright) !important;
+}
+
+.hero-section .btn-primary {
+    background-color: var(--gold-primary) !important;
+    color: var(--maroon-dark) !important;
+    border: none !important;
+}
+
+.hero-section .btn-primary:hover {
+    background-color: var(--gold-bright) !important;
+}
+
+/* Courses Section - Gold Background */
+.courses-section {
+    background-color: var(--gold-primary) !important;
+    background-image: none !important;
+}
+
+.courses-section .section-title,
+.courses-section .section-subtitle {
+    color: var(--maroon-dark) !important;
+}
+
+.courses-section .gradient-text {
+    background: none !important;
+    color: var(--maroon-primary) !important;
+    -webkit-background-clip: unset !important;
+    -webkit-text-fill-color: unset !important;
+}
+
+.course-card {
+    background: var(--white) !important;
+    border: 2px solid var(--maroon-primary) !important;
+}
+
+.course-card .course-title {
+    color: var(--maroon-primary) !important;
+}
+
+.course-card .course-description {
+    color: var(--maroon-medium) !important;
+}
+
+/* Facilities Section - Maroon Background */
+.facilities-section {
+    background-color: var(--maroon-medium) !important;
+    background-image: none !important;
+}
+
+.facilities-section .section-title,
+.facilities-section .section-subtitle {
+    color: var(--white) !important;
+}
+
+.facilities-section .gradient-text {
+    background: none !important;
+    color: var(--gold-bright) !important;
+    -webkit-background-clip: unset !important;
+    -webkit-text-fill-color: unset !important;
+}
+
+.facility-card {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 2px solid var(--gold-primary) !important;
+    backdrop-filter: blur(10px);
+}
+
+.facility-card h3,
+.facility-card p {
+    color: var(--white) !important;
+}
+
+/* Trainers Section - Gold Background */
+.trainers-section {
+    background-color: var(--gold-light) !important;
+    background-image: none !important;
+}
+
+.trainers-section .section-title,
+.trainers-section .section-subtitle {
+    color: var(--maroon-dark) !important;
+}
+
+.trainers-section .gradient-text {
+    background: none !important;
+    color: var(--maroon-primary) !important;
+    -webkit-background-clip: unset !important;
+    -webkit-text-fill-color: unset !important;
+}
+
+.trainer-card {
+    background: var(--white) !important;
+    border: 2px solid var(--maroon-primary) !important;
+}
+
+.trainer-name {
+    color: var(--maroon-primary) !important;
+}
+
+.trainer-role {
+    color: var(--gold-dark) !important;
+}
+
+.trainer-bio {
+    color: var(--maroon-medium) !important;
+}
+
+/* Testimonials Section - Maroon Background */
+.testimonials-section {
+    background-color: var(--maroon-dark) !important;
+    background-image: none !important;
+}
+
+.testimonials-section .section-title,
+.testimonials-section .section-subtitle {
+    color: var(--white) !important;
+}
+
+.testimonials-section .gradient-text {
+    background: none !important;
+    color: var(--gold-bright) !important;
+    -webkit-background-clip: unset !important;
+    -webkit-text-fill-color: unset !important;
+}
+
+.testimonial-card {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 2px solid var(--gold-primary) !important;
+}
+
+.testimonial-text,
+.author-name,
+.author-title {
+    color: var(--white) !important;
+}
+
+/* CTA Section - Gold Background */
+.cta-section {
+    background-color: var(--gold-primary) !important;
+    background-image: none !important;
+}
+
+.cta-section h2,
+.cta-section p {
+    color: var(--maroon-dark) !important;
+}
+
+.cta-section .btn-primary {
+    background-color: var(--maroon-primary) !important;
+    color: var(--white) !important;
+}
+
+.cta-section .btn-primary:hover {
+    background-color: var(--maroon-dark) !important;
+}
+
+/* Contact Section - Maroon Background */
+.contact-section {
+    background-color: var(--maroon-medium) !important;
+    background-image: none !important;
+}
+
+.contact-section .section-title,
+.contact-section .section-subtitle {
+    color: var(--white) !important;
+}
+
+.contact-section .gradient-text {
+    background: none !important;
+    color: var(--gold-bright) !important;
+    -webkit-background-clip: unset !important;
+    -webkit-text-fill-color: unset !important;
+}
+
+.contact-info h3,
+.contact-info p {
+    color: var(--white) !important;
+}
+
+.contact-form input,
+.contact-form textarea {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 2px solid var(--gold-primary) !important;
+    color: var(--white) !important;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+/* Footer - Maroon Background */
+.footer {
+    background-color: var(--maroon-dark) !important;
+    background-image: none !important;
+}
+
+.footer h4,
+.footer p,
+.footer a,
+.footer-description {
+    color: var(--white) !important;
+}
+
+.footer a:hover {
+    color: var(--gold-bright) !important;
+}
+
+/* Remove all gradient backgrounds */
+.hero-gradient,
+.footer-gradient,
+.card-glow {
+    display: none !important;
+}
+
+/* Update button styles - solid colors only */
+.btn {
+    background-image: none !important;
+}
+
+.btn-primary {
+    background-color: var(--gold-primary) !important;
+    color: var(--maroon-dark) !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--gold-bright) !important;
+}
+
+.btn-secondary {
+    background-color: transparent !important;
+    border: 2px solid var(--gold-primary) !important;
+    color: var(--gold-primary) !important;
+}
+
+.btn-secondary:hover {
+    background-color: var(--gold-primary) !important;
+    color: var(--maroon-dark) !important;
+}
+
+/* Navigation - Maroon */
+.nav {
+    background-color: var(--maroon-primary) !important;
+    background-image: none !important;
+}
+
+.nav.scrolled {
+    background-color: var(--maroon-dark) !important;
+}
+
+.nav-link {
+    color: var(--white) !important;
+}
+
+.nav-link:hover {
+    color: var(--gold-bright) !important;
+}

@@ -1,0 +1,355 @@
+/* ========================================
+   NEW HOME PAGE DESIGN - MODERN & CLEAN
+   Minimalist, Professional, Impactful
+   ======================================== */
+
+/* ===== HERO SECTION - MODERN REDESIGN ===== */
+.hero-section {
+    min-height: 100vh !important;
+    padding: 100px 0 80px !important;
+    position: relative !important;
+    overflow: hidden !important;
+    background: linear-gradient(135deg, #4a0e0e 0%, #6b1a1a 50%, #8b2828 100%) !important;
+}
+
+/* Modern Grid Background */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image:
+        linear-gradient(rgba(212, 175, 55, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(212, 175, 55, 0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+    opacity: 0.5;
+}
+
+/* Spotlight Effect */
+.hero-section::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at center, rgba(212, 175, 55, 0.15) 0%, transparent 50%);
+    animation: spotlight 10s ease-in-out infinite;
+}
+
+@keyframes spotlight {
+
+    0%,
+    100% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(10%, 10%);
+    }
+}
+
+/* Hero Container - Modern Layout */
+.hero-container {
+    position: relative !important;
+    z-index: 2 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+}
+
+/* Hero Content - Centered */
+.hero-content {
+    width: 100% !important;
+    max-width: 900px !important;
+    margin: 0 auto 4rem !important;
+}
+
+/* Modern Hero Title */
+.hero-title {
+    font-family: var(--font-display) !important;
+    font-size: 6rem !important;
+    font-weight: 900 !important;
+    line-height: 1.1 !important;
+    letter-spacing: -0.04em !important;
+    margin-bottom: 2rem !important;
+    color: var(--white) !important;
+    animation: fadeInScale 1s ease-out !important;
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Gradient Highlight - Modern */
+.hero-title .highlight {
+    display: block !important;
+    background: linear-gradient(135deg, #ffd700 0%, #d4af37 50%, #ffd700 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    background-size: 200% auto !important;
+    animation: gradientShift 3s ease infinite !important;
+}
+
+@keyframes gradientShift {
+
+    0%,
+    100% {
+        background-position: 0% center;
+    }
+
+    50% {
+        background-position: 100% center;
+    }
+}
+
+/* Modern Subtitle */
+.hero-subtitle {
+    font-size: 1.5rem !important;
+    font-weight: 400 !important;
+    line-height: 1.7 !important;
+    margin-bottom: 3rem !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+    max-width: 700px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    animation: fadeInUp 1s ease-out 0.3s both !important;
+}
+
+/* Modern CTA Buttons */
+.hero-actions {
+    display: flex !important;
+    gap: 1.5rem !important;
+    justify-content: center !important;
+    margin-bottom: 5rem !important;
+    animation: fadeInUp 1s ease-out 0.5s both !important;
+}
+
+.hero-actions .btn {
+    padding: 1.5rem 3.5rem !important;
+    font-size: 1.125rem !important;
+    font-weight: 700 !important;
+    border-radius: 50px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    transition: all 0.3s ease !important;
+    border: none !important;
+}
+
+.hero-actions .btn-primary {
+    background: linear-gradient(135deg, #ffd700, #d4af37) !important;
+    color: #4a0e0e !important;
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4) !important;
+}
+
+.hero-actions .btn-primary:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.6) !important;
+}
+
+.hero-actions .btn-secondary {
+    background: transparent !important;
+    color: var(--white) !important;
+    border: 2px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+.hero-actions .btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-color: rgba(255, 255, 255, 0.6) !important;
+}
+
+/* Modern Stats Grid */
+.hero-stats {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 2rem !important;
+    max-width: 900px !important;
+    margin: 0 auto 4rem !important;
+    animation: fadeInUp 1s ease-out 0.7s both !important;
+}
+
+.stat-item {
+    padding: 2rem !important;
+    background: rgba(255, 255, 255, 0.03) !important;
+    border: 1px solid rgba(212, 175, 55, 0.2) !important;
+    border-radius: 20px !important;
+    backdrop-filter: blur(10px) !important;
+    transition: all 0.4s ease !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.stat-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.1), transparent);
+    transition: left 0.5s ease;
+}
+
+.stat-item:hover::before {
+    left: 100%;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px) !important;
+    border-color: rgba(212, 175, 55, 0.5) !important;
+    background: rgba(255, 255, 255, 0.05) !important;
+}
+
+.stat-number {
+    font-size: 3.5rem !important;
+    font-weight: 900 !important;
+    font-family: var(--font-display) !important;
+    color: #ffd700 !important;
+    line-height: 1 !important;
+    margin-bottom: 0.5rem !important;
+}
+
+.stat-label {
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    color: rgba(255, 255, 255, 0.8) !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.1em !important;
+}
+
+/* Hero Visual - Modern Card */
+.hero-visual {
+    width: 100% !important;
+    max-width: 1000px !important;
+    margin: 0 auto !important;
+    animation: fadeInUp 1s ease-out 0.9s both !important;
+}
+
+.hero-image-container {
+    position: relative !important;
+    border-radius: 30px !important;
+    overflow: hidden !important;
+    box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5) !important;
+    transition: all 0.5s ease !important;
+}
+
+.hero-image-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg,
+            rgba(107, 26, 26, 0.6) 0%,
+            rgba(212, 175, 55, 0.2) 50%,
+            rgba(107, 26, 26, 0.5) 100%);
+    z-index: 1;
+}
+
+.hero-image-container:hover {
+    transform: scale(1.02) !important;
+    box-shadow: 0 50px 120px rgba(212, 175, 55, 0.3) !important;
+}
+
+.hero-background-image {
+    width: 100% !important;
+    height: auto !important;
+    display: block !important;
+    transition: all 0.5s ease !important;
+}
+
+/* Scroll Indicator */
+.scroll-indicator {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateX(-50%) translateY(0);
+    }
+
+    50% {
+        transform: translateX(-50%) translateY(-10px);
+    }
+}
+
+.scroll-indicator::after {
+    content: '↓';
+    font-size: 1.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .hero-title {
+        font-size: 4.5rem !important;
+    }
+
+    .hero-subtitle {
+        font-size: 1.25rem !important;
+    }
+
+    .stat-number {
+        font-size: 3rem !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 120px 0 60px !important;
+    }
+
+    .hero-title {
+        font-size: 3rem !important;
+    }
+
+    .hero-subtitle {
+        font-size: 1.125rem !important;
+    }
+
+    .hero-actions {
+        flex-direction: column !important;
+        width: 100% !important;
+    }
+
+    .hero-actions .btn {
+        width: 100% !important;
+    }
+
+    .hero-stats {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem !important;
+    }
+
+    .stat-number {
+        font-size: 2.5rem !important;
+    }
+}

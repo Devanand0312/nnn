@@ -1,0 +1,526 @@
+/* ========================================
+   PREMIUM WEBSITE DESIGN - SPIKE THINK
+   Modern, Luxurious, Professional
+   ======================================== */
+
+/* ===== ENHANCED TYPOGRAPHY ===== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    /* Premium Fonts */
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Enhanced Spacing */
+    --section-padding: 120px;
+    --container-max: 1400px;
+    --card-gap: 3rem;
+}
+
+/* Typography Scale */
+h1,
+.hero-title {
+    font-family: var(--font-display);
+    font-size: 5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.5rem;
+}
+
+h2,
+.section-title {
+    font-family: var(--font-display);
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    margin-bottom: 1rem;
+}
+
+h3 {
+    font-family: var(--font-body);
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+}
+
+p,
+.body-text {
+    font-family: var(--font-body);
+    font-size: 1.125rem;
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+.section-subtitle {
+    font-size: 1.5rem;
+    font-weight: 300;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+/* ===== PREMIUM NAVIGATION ===== */
+.nav {
+    height: 100px !important;
+    padding: 1.5rem 0 !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav.scrolled {
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2) !important;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.nav-logo .logo-swoosh {
+    width: 60px !important;
+    height: 50px !important;
+}
+
+.nav-logo .logo-text-main {
+    font-size: 1.5rem !important;
+}
+
+.nav-link {
+    font-size: 1.1rem !important;
+    font-weight: 500 !important;
+    padding: 0.75rem 1.5rem !important;
+    transition: all 0.3s ease !important;
+}
+
+.nav-link:hover {
+    transform: translateY(-2px);
+}
+
+/* ===== HERO SECTION PREMIUM ===== */
+.hero-section {
+    min-height: 100vh !important;
+    padding: 150px 0 100px !important;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-title {
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero-subtitle {
+    font-size: 1.75rem !important;
+    font-weight: 300;
+    margin-bottom: 3rem;
+    animation: fadeInUp 1s ease-out 0.2s both;
+}
+
+.hero-stats {
+    margin: 4rem 0 !important;
+    gap: 4rem !important;
+}
+
+.stat-item {
+    padding: 2rem !important;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    transition: all 0.4s ease;
+}
+
+.stat-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(212, 175, 55, 0.3);
+    border-color: rgba(212, 175, 55, 0.5);
+}
+
+.stat-number {
+    font-size: 4rem !important;
+    font-weight: 800;
+    font-family: var(--font-display);
+}
+
+.stat-label {
+    font-size: 1.25rem !important;
+    margin-top: 0.5rem;
+}
+
+/* ===== PREMIUM BUTTONS ===== */
+.btn {
+    padding: 1.25rem 3rem !important;
+    font-size: 1.125rem !important;
+    font-weight: 600 !important;
+    border-radius: 60px !important;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+.btn:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.4) !important;
+}
+
+.btn-large {
+    padding: 1.5rem 4rem !important;
+    font-size: 1.25rem !important;
+}
+
+/* ===== SECTION SPACING ===== */
+.section {
+    padding: var(--section-padding) 0 !important;
+    position: relative;
+}
+
+.container {
+    max-width: var(--container-max) !important;
+    padding: 0 2rem !important;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 5rem !important;
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* Decorative Section Divider */
+.section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, var(--gold-primary), transparent);
+}
+
+/* ===== PREMIUM COURSE CARDS ===== */
+.courses-grid {
+    gap: var(--card-gap) !important;
+}
+
+.course-card {
+    padding: 0 !important;
+    border-radius: 30px !important;
+    overflow: hidden;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1) !important;
+    height: auto !important;
+}
+
+.course-card:hover {
+    transform: translateY(-15px) !important;
+    box-shadow: 0 25px 60px rgba(212, 175, 55, 0.3) !important;
+}
+
+.course-card-front {
+    padding: 2.5rem !important;
+}
+
+.course-icon.course-image {
+    height: 250px !important;
+    margin: -2.5rem -2.5rem 2rem -2.5rem !important;
+    border-radius: 30px 30px 0 0 !important;
+}
+
+.course-title {
+    font-size: 2rem !important;
+    margin-bottom: 1.25rem !important;
+    font-family: var(--font-display) !important;
+}
+
+.course-description {
+    font-size: 1.125rem !important;
+    line-height: 1.7 !important;
+    margin-bottom: 2rem !important;
+}
+
+.course-meta {
+    gap: 1.5rem !important;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.course-duration,
+.course-level {
+    padding: 0.75rem 1.5rem !important;
+    font-size: 1rem !important;
+    font-weight: 600;
+}
+
+/* ===== PREMIUM FACILITY CARDS ===== */
+.facility-card {
+    padding: 3rem !important;
+    border-radius: 25px !important;
+    transition: all 0.4s ease !important;
+    backdrop-filter: blur(20px) !important;
+}
+
+.facility-card:hover {
+    transform: translateY(-10px) scale(1.02);
+}
+
+.facility-icon {
+    width: 100px !important;
+    height: 100px !important;
+    margin-bottom: 2rem !important;
+}
+
+.facility-card h3 {
+    font-size: 1.75rem !important;
+    margin-bottom: 1rem !important;
+}
+
+.facility-card p {
+    font-size: 1.125rem !important;
+    line-height: 1.7 !important;
+}
+
+/* ===== PREMIUM TRAINER CARDS ===== */
+.trainer-card {
+    padding: 3rem !important;
+    border-radius: 30px !important;
+    transition: all 0.5s ease !important;
+    text-align: center;
+}
+
+.trainer-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15) !important;
+}
+
+.trainer-avatar {
+    width: 150px !important;
+    height: 150px !important;
+    margin: 0 auto 2rem !important;
+    border-width: 5px !important;
+}
+
+.trainer-name {
+    font-size: 2rem !important;
+    font-family: var(--font-display) !important;
+    margin-bottom: 0.75rem !important;
+}
+
+.trainer-role {
+    font-size: 1.25rem !important;
+    font-weight: 600 !important;
+    margin-bottom: 1.5rem !important;
+}
+
+.trainer-bio {
+    font-size: 1.125rem !important;
+    line-height: 1.7 !important;
+}
+
+/* ===== PREMIUM TESTIMONIALS ===== */
+.testimonial-card {
+    padding: 3.5rem !important;
+    border-radius: 30px !important;
+    backdrop-filter: blur(20px) !important;
+    position: relative;
+}
+
+.testimonial-card::before {
+    content: '"';
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    font-size: 8rem;
+    font-family: var(--font-display);
+    color: rgba(212, 175, 55, 0.2);
+    line-height: 1;
+}
+
+.testimonial-text {
+    font-size: 1.375rem !important;
+    line-height: 1.8 !important;
+    font-style: italic;
+    margin-bottom: 2rem !important;
+    position: relative;
+    z-index: 1;
+}
+
+.testimonial-rating {
+    margin-bottom: 2rem !important;
+}
+
+.testimonial-rating svg {
+    width: 28px !important;
+    height: 28px !important;
+}
+
+.author-name {
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+}
+
+.author-title {
+    font-size: 1.125rem !important;
+}
+
+/* ===== PREMIUM FORMS ===== */
+.contact-form input,
+.contact-form textarea {
+    height: 65px !important;
+    padding: 1.25rem 1.75rem !important;
+    font-size: 1.125rem !important;
+    border-radius: 15px !important;
+    border-width: 2px !important;
+    transition: all 0.3s ease !important;
+}
+
+.contact-form textarea {
+    height: 180px !important;
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2) !important;
+}
+
+/* ===== PREMIUM FOOTER ===== */
+.footer {
+    padding: 80px 0 40px !important;
+}
+
+.footer-grid {
+    gap: 4rem !important;
+    margin-bottom: 4rem;
+}
+
+.footer h4 {
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+    margin-bottom: 1.5rem !important;
+}
+
+.footer a {
+    font-size: 1.125rem !important;
+    padding: 0.5rem 0 !important;
+    display: inline-block;
+    transition: all 0.3s ease !important;
+}
+
+.footer a:hover {
+    transform: translateX(5px);
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.animate-on-scroll.animated {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== RESPONSIVE PREMIUM DESIGN ===== */
+@media (max-width: 1200px) {
+
+    h1,
+    .hero-title {
+        font-size: 4rem;
+    }
+
+    h2,
+    .section-title {
+        font-size: 3rem;
+    }
+
+    .stat-number {
+        font-size: 3rem !important;
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --section-padding: 80px;
+        --card-gap: 2rem;
+    }
+
+    h1,
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    h2,
+    .section-title {
+        font-size: 2.5rem;
+    }
+
+    h3 {
+        font-size: 1.5rem;
+    }
+
+    .nav {
+        height: 80px !important;
+    }
+
+    .hero-section {
+        padding: 120px 0 80px !important;
+    }
+
+    .hero-subtitle {
+        font-size: 1.25rem !important;
+    }
+
+    .stat-number {
+        font-size: 2.5rem !important;
+    }
+
+    .btn {
+        padding: 1rem 2rem !important;
+    }
+
+    .btn-large {
+        padding: 1.25rem 2.5rem !important;
+    }
+
+    .course-icon.course-image {
+        height: 200px !important;
+    }
+
+    .trainer-avatar {
+        width: 120px !important;
+        height: 120px !important;
+    }
+}

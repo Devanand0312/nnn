@@ -1,0 +1,64 @@
+/* Fix for Click Animation Issues */
+
+/* Prevent icons from scaling on click */
+.course-icon,
+.facility-icon,
+.trainer-avatar,
+.contact-icon,
+.logo-icon,
+.hero-icon,
+svg {
+    pointer-events: auto;
+    user-select: none;
+}
+
+/* Remove active/focus states that might cause scaling */
+.course-icon:active,
+.facility-icon:active,
+.trainer-avatar:active,
+.contact-icon:active,
+.logo-icon:active,
+.hero-icon:active,
+svg:active {
+    transform: none !important;
+}
+
+/* Prevent button content from scaling */
+.btn:active {
+    transform: translateY(2px);
+}
+
+.btn svg:active,
+.btn *:active {
+    transform: none !important;
+}
+
+/* Disable ripple effect styles */
+.ripple {
+    display: none !important;
+}
+
+/* Ensure course images don't scale on click */
+.course-image:active,
+.course-image img:active {
+    transform: none !important;
+}
+
+/* Fix for any clickable elements */
+button:active svg,
+a:active svg {
+    transform: none !important;
+}
+
+/* Prevent default browser behaviors */
+* {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a,
+svg {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
